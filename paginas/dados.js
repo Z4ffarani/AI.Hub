@@ -43,6 +43,11 @@ const dadosIA = {
     ],
     "agente": [
         {
+            titulo: "9RouterX",
+            imagem: "https://9routerx.yanstd.dev/favicon.ico",
+            link: "https://9routerx.yanstd.dev"
+        },
+        {
             titulo: "Manus",
             imagem: "https://logowik.com/content/uploads/images/manus271.logowik.com.webp",
             link: "https://manus.im/?index=1"
